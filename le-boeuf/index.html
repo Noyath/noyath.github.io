@@ -19,14 +19,14 @@
 <script>/* Si le jeu ne démarre pas, on affiche pourquoi au lieu de rester bloqué */
 (function () { function dit(m) { var b = document.getElementById('ampli'); if (b && b.disabled) { b.textContent = 'Ça coince : ' + m; b.style.fontSize = '13px'; } }
 addEventListener('error', function (e) { dit(e.message || 'fichier introuvable'); }); addEventListener('unhandledrejection', function (e) { dit(String(e.reason && e.reason.message || e.reason)); }); })();</script>
-  <script type="module" crossorigin src="./assets/index-DrBL6sQ0.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C8iPFahD.css">
+  <script type="module" crossorigin src="./assets/index-CLw-CxqK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xWDZAWzv.css">
 </head>
 <body>
 <main id="app">
   <section id="scene">
     <canvas id="c" aria-label="La rue, vue de côté"></canvas>
-    <header><b id="lieu">Ta chambre</b><span id="soir"></span><button id="bcarnet">Carnet <span id="nb">0/13</span></button></header>
+    <header><b id="lieu">Ta chambre</b><span id="soir"></span><button id="bcarnet">Carnet <span id="nb">0/14</span></button></header>
     <div id="bulle" hidden><b></b><p></p><button></button><button class="deux" hidden></button></div>
     <div id="note" role="status"></div>
   </section>
@@ -35,14 +35,14 @@ addEventListener('error', function (e) { dit(e.message || 'fichier introuvable')
     <div id="piste" aria-hidden="true"></div>
     <div id="pads"></div>
     <div id="cours" hidden></div>
-    <div id="outils"><button id="annule">Annuler</button><button id="vider">Vider l'instrument</button><button id="airs">Morceaux</button></div>
+    <div id="outils"><button id="annule">Annuler</button><button id="vider" aria-label="Vider l'instrument">Vider</button><button id="accords">Accords</button><button id="airs">Morceaux</button></div>
   </section>
   <div id="debut" class="voile"><div>
     <h1>Le Bœuf</h1>
     <p>Une initiation à la musique, reconnue par personne.</p>
     <div id="pulls" role="group" aria-label="Couleur de ton pull"></div>
     <button id="ampli" disabled>Chargement…</button>
-    <small>Avec le son, c'est mieux. Sans le son, c'est de la marche. <span id="version">Version 3</span></small>
+    <small>Avec le son, c'est mieux. Sans le son, c'est de la marche. <span id="version">Version 4</span></small>
     <button id="installe" hidden>Installer l'appli</button><p id="aide" hidden></p>
   </div></div>
   <div id="carnet" class="voile" hidden><div><h2>Ce que tu as fait sans faire exprès</h2><ul></ul><button class="ferme">Fermer</button></div></div>
