@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Bœuf</title>
+<meta name="claude:search" content="Jeu musical en français, jouable au doigt ou au clavier. On promène un personnage dans une rue la nuit, on joue sept instruments sur une boucle, on recrute des musiciens, on suit des cours et on joue huit airs du domaine public à son propre tempo. Décors 2D illustrés et éclairés. Aussi appelé jeu de jam, boucleur ou initiation à la musique.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#23304f">
+<!-- appli -->
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icones/icone-180.png">
+<link rel="icon" type="image/png" href="./icones/icone-192.png">
+<link rel="apple-touch-startup-image" href="./icones/lancement-xr.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Le Bœuf">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<!-- /appli -->
+<script>/* Si le jeu ne démarre pas, on affiche pourquoi au lieu de rester bloqué */
+(function () { function dit(m) { var b = document.getElementById('ampli'); if (b && b.disabled) { b.textContent = 'Ça coince : ' + m; b.style.fontSize = '13px'; } }
+addEventListener('error', function (e) { dit(e.message || 'fichier introuvable'); }); addEventListener('unhandledrejection', function (e) { dit(String(e.reason && e.reason.message || e.reason)); }); })();</script>
+  <script type="module" crossorigin src="./assets/index-Du9TcZMQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DaCAOSbR.css">
+</head>
+<body>
+<main id="app">
+  <section id="scene">
+    <canvas id="c" aria-label="La rue, vue de côté"></canvas>
+    <header><b id="lieu">Ta chambre</b><span id="soir"></span><button id="bcarnet">Carnet <span id="nb">0/13</span></button></header>
+    <div id="bulle" hidden><b></b><p></p><button></button></div>
+    <div id="note" role="status"></div>
+  </section>
+  <section id="jeu">
+    <div id="tabs" role="group" aria-label="Instrument"></div>
+    <div id="piste" aria-hidden="true"></div>
+    <div id="pads"></div>
+    <div id="cours" hidden></div>
+    <div id="outils"><button id="annule">Annuler</button><button id="vider">Vider l'instrument</button><button id="airs">Morceaux</button></div>
+  </section>
+  <div id="debut" class="voile"><div>
+    <h1>Le Bœuf</h1>
+    <p>Une initiation à la musique, reconnue par personne.</p>
+    <div id="pulls" role="group" aria-label="Couleur de ton pull"></div>
+    <button id="ampli" disabled>Chargement…</button>
+    <small>Avec le son, c'est mieux. Sans le son, c'est de la marche.</small>
+    <button id="installe" hidden>Installer l'appli</button><p id="aide" hidden></p>
+  </div></div>
+  <div id="carnet" class="voile" hidden><div><h2>Ce que tu as fait sans faire exprès</h2><ul></ul><button class="ferme">Fermer</button></div></div>
+  <div id="fin" class="voile" hidden><div><h2>La critique du lendemain</h2><div id="crit"></div><div class="rang"><button id="rejoue">Une autre soirée</button><button class="ferme">Rester là</button></div></div></div>
+</main>
+</body>
+</html>
