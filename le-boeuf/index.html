@@ -19,8 +19,8 @@
 <script>/* Si le jeu ne démarre pas, on affiche pourquoi au lieu de rester bloqué */
 (function () { function dit(m) { var b = document.getElementById('ampli'); if (b && b.disabled) { b.textContent = 'Ça coince : ' + m; b.style.fontSize = '13px'; } }
 addEventListener('error', function (e) { dit(e.message || 'fichier introuvable'); }); addEventListener('unhandledrejection', function (e) { dit(String(e.reason && e.reason.message || e.reason)); }); })();</script>
-  <script type="module" crossorigin src="./assets/index-BtjWSPby.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B-sgCnXj.css">
+  <script type="module" crossorigin src="./assets/index-DrBL6sQ0.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C8iPFahD.css">
 </head>
 <body>
 <main id="app">
@@ -42,7 +42,7 @@ addEventListener('error', function (e) { dit(e.message || 'fichier introuvable')
     <p>Une initiation à la musique, reconnue par personne.</p>
     <div id="pulls" role="group" aria-label="Couleur de ton pull"></div>
     <button id="ampli" disabled>Chargement…</button>
-    <small>Avec le son, c'est mieux. Sans le son, c'est de la marche.</small>
+    <small>Avec le son, c'est mieux. Sans le son, c'est de la marche. <span id="version">Version 3</span></small>
     <button id="installe" hidden>Installer l'appli</button><p id="aide" hidden></p>
   </div></div>
   <div id="carnet" class="voile" hidden><div><h2>Ce que tu as fait sans faire exprès</h2><ul></ul><button class="ferme">Fermer</button></div></div>
