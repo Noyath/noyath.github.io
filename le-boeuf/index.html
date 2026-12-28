@@ -19,15 +19,15 @@
 <script>/* Si le jeu ne démarre pas, on affiche pourquoi au lieu de rester bloqué */
 (function () { function dit(m) { var b = document.getElementById('ampli'); if (b && b.disabled) { b.textContent = 'Ça coince : ' + m; b.style.fontSize = '13px'; } }
 addEventListener('error', function (e) { dit(e.message || 'fichier introuvable'); }); addEventListener('unhandledrejection', function (e) { dit(String(e.reason && e.reason.message || e.reason)); }); })();</script>
-  <script type="module" crossorigin src="./assets/index-Du9TcZMQ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DaCAOSbR.css">
+  <script type="module" crossorigin src="./assets/index-BtjWSPby.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B-sgCnXj.css">
 </head>
 <body>
 <main id="app">
   <section id="scene">
     <canvas id="c" aria-label="La rue, vue de côté"></canvas>
     <header><b id="lieu">Ta chambre</b><span id="soir"></span><button id="bcarnet">Carnet <span id="nb">0/13</span></button></header>
-    <div id="bulle" hidden><b></b><p></p><button></button></div>
+    <div id="bulle" hidden><b></b><p></p><button></button><button class="deux" hidden></button></div>
     <div id="note" role="status"></div>
   </section>
   <section id="jeu">
